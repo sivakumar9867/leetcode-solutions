@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 138 | 108 | 26 | 4 |
+| 139 | 109 | 26 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 10 days | 43 |
+| 1 days | 10 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-12 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
 | 2026-11-15 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 75 | 54% |
-| Math | 49 | 36% |
+| Array | 76 | 55% |
+| Math | 49 | 35% |
 | Two Pointers | 29 | 21% |
-| Hash Table | 27 | 20% |
-| Sorting | 26 | 19% |
+| Hash Table | 28 | 20% |
+| Sorting | 27 | 19% |
 | String | 21 | 15% |
-| Binary Search | 13 | 9% |
+| Binary Search | 14 | 10% |
 | Simulation | 12 | 9% |
 | Bit Manipulation | 11 | 8% |
 | Linked List | 11 | 8% |
@@ -49,9 +49,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 75 |
+| [Array](Topics/array/) | 76 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Search](Topics/binary-search/) | 13 |
+| [Binary Search](Topics/binary-search/) | 14 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 27 |
+| [Hash Table](Topics/hash-table/) | 28 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 1 |
@@ -91,7 +91,7 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 12 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 26 |
+| [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
