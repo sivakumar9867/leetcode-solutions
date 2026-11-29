@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-17T16:05:54.869Z",
+  "updatedAt": "2026-11-29T15:50:41.775Z",
   "problems": [
     {
       "frontendId": "4",
@@ -244,6 +244,26 @@
           "path": "solutions/0633-sum-of-square-numbers/0633-sum-of-square-numbers.cpp",
           "sha": "61bb520fe9dc990f41db61f4136a510c741048f2",
           "lastSyncedAt": "2026-11-17T16:01:13.681Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "problemName": "0888-fair-candy-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fair-candy-swap/",
+      "folderPath": "solutions/0888-fair-candy-swap/",
+      "readmePath": "solutions/0888-fair-candy-swap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0888-fair-candy-swap.cpp",
+          "path": "solutions/0888-fair-candy-swap/0888-fair-candy-swap.cpp",
+          "sha": "be902ade1758eedfa7606ea54c31b03d7ce516aa",
+          "lastSyncedAt": "2026-11-29T15:50:41.775Z"
         }
       ]
     },
