@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-27T14:22:50.496Z",
+  "updatedAt": "2026-11-29T15:50:41.775Z",
   "problems": [
     {
       "frontendId": "15",
@@ -344,6 +344,26 @@
           "path": "solutions/0747-largest-number-at-least-twice-of-others/0747-largest-number-at-least-twice-of-others.cpp",
           "sha": "797d649f4ad4f47ae342ac8da01015e9f60c45da",
           "lastSyncedAt": "2026-11-17T16:03:06.508Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "problemName": "0888-fair-candy-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fair-candy-swap/",
+      "folderPath": "solutions/0888-fair-candy-swap/",
+      "readmePath": "solutions/0888-fair-candy-swap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0888-fair-candy-swap.cpp",
+          "path": "solutions/0888-fair-candy-swap/0888-fair-candy-swap.cpp",
+          "sha": "be902ade1758eedfa7606ea54c31b03d7ce516aa",
+          "lastSyncedAt": "2026-11-29T15:50:41.775Z"
         }
       ]
     },
