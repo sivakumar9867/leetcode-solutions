@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T14:22:50.496Z",
+  "updatedAt": "2026-11-29T15:50:41.775Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "solutions/0645-set-mismatch/0645-set-mismatch.cpp",
           "sha": "8bfa55f6d044c2c7e8cea3be14488231b8f01271",
           "lastSyncedAt": "2026-11-17T15:54:20.669Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "888",
+      "title": "Fair Candy Swap",
+      "slug": "fair-candy-swap",
+      "problemName": "0888-fair-candy-swap",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fair-candy-swap/",
+      "folderPath": "solutions/0888-fair-candy-swap/",
+      "readmePath": "solutions/0888-fair-candy-swap/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0888-fair-candy-swap.cpp",
+          "path": "solutions/0888-fair-candy-swap/0888-fair-candy-swap.cpp",
+          "sha": "be902ade1758eedfa7606ea54c31b03d7ce516aa",
+          "lastSyncedAt": "2026-11-29T15:50:41.775Z"
         }
       ]
     },
