@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2027-01-01T17:54:31.203Z",
+  "updatedAt": "2027-01-02T17:06:37.502Z",
   "problems": [
+    {
+      "frontendId": "1741",
+      "title": "Find Total Time Spent by Each Employee",
+      "slug": "find-total-time-spent-by-each-employee",
+      "problemName": "1741-find-total-time-spent-by-each-employee",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-total-time-spent-by-each-employee/",
+      "folderPath": "solutions/1741-find-total-time-spent-by-each-employee/",
+      "readmePath": "solutions/1741-find-total-time-spent-by-each-employee/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1741-find-total-time-spent-by-each-employee.sql",
+          "path": "solutions/1741-find-total-time-spent-by-each-employee/1741-find-total-time-spent-by-each-employee.sql",
+          "sha": "69d34ddb11723cc34ae4cf63b2a73cb2087ab49c",
+          "lastSyncedAt": "2027-01-02T17:06:37.502Z"
+        }
+      ]
+    },
     {
       "frontendId": "2356",
       "title": "Number of Unique Subjects Taught by Each Teacher",
